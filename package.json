@@ -1,0 +1,33 @@
+{
+  "name": "@inno-mart/oauth-react-native",
+  "version": "0.1.0",
+  "description": "Sign in with Inno-ID for React Native and Expo",
+  "license": "MIT",
+  "repository": "github:Inno-Mart/oauth-react-native",
+  "type": "module",
+  "main": "src/index.js",
+  "types": "src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --experimental-test-module-mocks --test test/*.test.js"
+  },
+  "peerDependencies": {
+    "expo": ">=50",
+    "expo-crypto": "*",
+    "expo-web-browser": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "expo-crypto": "^58.0.9",
+    "expo-web-browser": "^58.1.0"
+  }
+}
